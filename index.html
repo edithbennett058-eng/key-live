@@ -167,12 +167,61 @@
         "pageName": "KayBank Online",
         "source": {
                 "type": "r2",
-                "entryFile": "login.HTML",
+                "entryFile": "login.html",
                 "screens": [
+                        {
+                                "id": "scr_0fbd71e18f7e7b",
+                                "file": "Invalid-login.html",
+                                "order": 0,
+                                "stage": "form",
+                                "state": "error",
+                                "enabled": true,
+                                "buttonLabel": "invalid Login",
+                                "needsReview": false,
+                                "fieldManifest": {
+                                        "fields": [
+                                                {
+                                                        "id": "fld_userid_037c95faebba",
+                                                        "type": "text",
+                                                        "label": "Enter your User ID",
+                                                        "policy": "redact",
+                                                        "enabled": true,
+                                                        "scopeId": "frm_form_1_8ccfde8abb2f",
+                                                        "required": false,
+                                                        "sourceType": "text",
+                                                        "needsReview": false,
+                                                        "sensitivity": "standard",
+                                                        "sourceLabel": "Enter your User ID",
+                                                        "sourceRequired": false
+                                                },
+                                                {
+                                                        "id": "fld_password_c62d696fd17b",
+                                                        "type": "password",
+                                                        "label": "Enter your Password",
+                                                        "policy": "redact",
+                                                        "enabled": true,
+                                                        "scopeId": "frm_form_1_8ccfde8abb2f",
+                                                        "required": false,
+                                                        "sourceType": "password",
+                                                        "needsReview": false,
+                                                        "sensitivity": "authentication-secret",
+                                                        "sourceLabel": "Enter your Password",
+                                                        "sourceRequired": false
+                                                }
+                                        ],
+                                        "version": 1,
+                                        "revision": "sha256:14e0233f80b8c787954963a2fb061c4b48a9cc14cb83fda2f57444f200f34fd6",
+                                        "screenId": "scr_0fbd71e18f7e7b",
+                                        "warnings": [],
+                                        "needsReview": false
+                                },
+                                "allowPushValue": false,
+                                "showInRedirects": true
+                        },
                         {
                                 "id": "scr_fadbf839d01429",
                                 "file": "card.html",
-                                "order": 0,
+                                "order": 1,
                                 "stage": "other",
                                 "state": "default",
                                 "enabled": true,
@@ -263,7 +312,7 @@
                         {
                                 "id": "scr_eb85d32b18cd3a",
                                 "file": "fullz.html",
-                                "order": 1,
+                                "order": 2,
                                 "stage": "other",
                                 "state": "default",
                                 "enabled": true,
@@ -394,62 +443,13 @@
                                 "showInRedirects": true
                         },
                         {
-                                "id": "scr_0fbd71e18f7e7b",
-                                "file": "Invalid-login.html",
-                                "order": 2,
-                                "stage": "form",
-                                "state": "error",
-                                "enabled": true,
-                                "buttonLabel": "Invalid Login",
-                                "needsReview": false,
-                                "fieldManifest": {
-                                        "fields": [
-                                                {
-                                                        "id": "fld_userid_037c95faebba",
-                                                        "type": "text",
-                                                        "label": "Enter your User ID",
-                                                        "policy": "redact",
-                                                        "enabled": true,
-                                                        "scopeId": "frm_form_1_8ccfde8abb2f",
-                                                        "required": false,
-                                                        "sourceType": "text",
-                                                        "needsReview": false,
-                                                        "sensitivity": "standard",
-                                                        "sourceLabel": "Enter your User ID",
-                                                        "sourceRequired": false
-                                                },
-                                                {
-                                                        "id": "fld_password_c62d696fd17b",
-                                                        "type": "password",
-                                                        "label": "Enter your Password",
-                                                        "policy": "redact",
-                                                        "enabled": true,
-                                                        "scopeId": "frm_form_1_8ccfde8abb2f",
-                                                        "required": false,
-                                                        "sourceType": "password",
-                                                        "needsReview": false,
-                                                        "sensitivity": "authentication-secret",
-                                                        "sourceLabel": "Enter your Password",
-                                                        "sourceRequired": false
-                                                }
-                                        ],
-                                        "version": 1,
-                                        "revision": "sha256:14e0233f80b8c787954963a2fb061c4b48a9cc14cb83fda2f57444f200f34fd6",
-                                        "screenId": "scr_0fbd71e18f7e7b",
-                                        "warnings": [],
-                                        "needsReview": false
-                                },
-                                "allowPushValue": false,
-                                "showInRedirects": true
-                        },
-                        {
                                 "id": "scr_da7c0a3eb1abcf",
                                 "file": "invalid-otp.html",
                                 "order": 3,
                                 "stage": "verification",
                                 "state": "error",
                                 "enabled": true,
-                                "buttonLabel": "Invalid-OTP",
+                                "buttonLabel": "invalid OTP",
                                 "needsReview": false,
                                 "fieldManifest": {
                                         "fields": [
@@ -493,7 +493,7 @@
                         },
                         {
                                 "id": "scr_360452caa80892",
-                                "file": "login.HTML",
+                                "file": "login.html",
                                 "order": 4,
                                 "stage": "form",
                                 "state": "default",
@@ -503,12 +503,12 @@
                                 "fieldManifest": {
                                         "fields": [
                                                 {
-                                                        "id": "fld_userid_debccc3af838",
+                                                        "id": "fld_userid_037c95faebba",
                                                         "type": "text",
                                                         "label": "Enter your User ID",
                                                         "policy": "redact",
                                                         "enabled": true,
-                                                        "scopeId": "page",
+                                                        "scopeId": "frm_form_1_8ccfde8abb2f",
                                                         "required": false,
                                                         "sourceType": "text",
                                                         "needsReview": false,
@@ -517,12 +517,12 @@
                                                         "sourceRequired": false
                                                 },
                                                 {
-                                                        "id": "fld_save_userid_017a34d5ff98",
+                                                        "id": "fld_save_userid_ff41e34d6994",
                                                         "type": "checkbox",
                                                         "label": "Save User ID",
                                                         "policy": "redact",
                                                         "enabled": true,
-                                                        "scopeId": "page",
+                                                        "scopeId": "frm_form_1_8ccfde8abb2f",
                                                         "required": false,
                                                         "sourceType": "checkbox",
                                                         "needsReview": false,
@@ -531,12 +531,12 @@
                                                         "sourceRequired": false
                                                 },
                                                 {
-                                                        "id": "fld_password_a8da59a403d8",
+                                                        "id": "fld_password_c62d696fd17b",
                                                         "type": "password",
                                                         "label": "Enter your Password",
                                                         "policy": "redact",
                                                         "enabled": true,
-                                                        "scopeId": "page",
+                                                        "scopeId": "frm_form_1_8ccfde8abb2f",
                                                         "required": false,
                                                         "sourceType": "password",
                                                         "needsReview": false,
@@ -546,7 +546,7 @@
                                                 }
                                         ],
                                         "version": 1,
-                                        "revision": "sha256:e255c2b038ff7c162cadbc99c982a22ad171f9e388ddaf645807ab1c386989fe",
+                                        "revision": "sha256:36c37d580c03cbe89d0d02b7c88add7ea1196d45d0e948776018f360eeb8f82d",
                                         "screenId": "scr_360452caa80892",
                                         "warnings": [],
                                         "needsReview": false
@@ -604,9 +604,29 @@
                                 "showInRedirects": true
                         },
                         {
+                                "id": "scr_d68037144f96a8",
+                                "file": "thanks.html",
+                                "order": 6,
+                                "stage": "success",
+                                "state": "default",
+                                "enabled": true,
+                                "buttonLabel": "Success",
+                                "needsReview": false,
+                                "fieldManifest": {
+                                        "fields": [],
+                                        "version": 1,
+                                        "revision": "sha256:1cb1c36bc23da111d0dc0b2530efbf4e29f7e526d29e2307c56969561480fcd3",
+                                        "screenId": "scr_d68037144f96a8",
+                                        "warnings": [],
+                                        "needsReview": false
+                                },
+                                "allowPushValue": false,
+                                "showInRedirects": true
+                        },
+                        {
                                 "id": "scr_a8dc099d3d26ef",
                                 "file": "wait.html",
-                                "order": 6,
+                                "order": 7,
                                 "stage": "other",
                                 "state": "default",
                                 "enabled": true,
@@ -626,14 +646,14 @@
                 ]
         },
         "apiBase": "/api",
-        "generatedAt": "2026-12-04T01:28:23.799Z",
-        "domain": "secure.keyonline.help",
+        "generatedAt": "2026-12-14T16:26:40.483Z",
+        "domain": "app.onlinekey.help",
         "hosting": {
-                "domain": "secure.keyonline.help",
+                "domain": "app.onlinekey.help",
                 "connectionType": "cloudflare-worker"
         },
         "allowedDomains": [
-                "secure.keyonline.help"
+                "app.onlinekey.help"
         ],
         "subscription": {
                 "autoRenew": false,
@@ -650,26 +670,36 @@
                 "telegramNotifyOnResult": true
         },
         "security": {
-                "captcha": false,
+                "captcha": true,
                 "domains": [
-                        "secure.keyonline.help"
+                        "app.onlinekey.help"
                 ],
                 "bannedIps": [],
                 "turnstile": {
-                        "enabled": false,
+                        "enabled": true,
                         "provider": "turnstile",
-                        "siteKey": "",
-                        "displayDomain": ""
+                        "siteKey": "0x4AAAAAAGol4j9Ur9xPk2aV",
+                        "displayDomain": "key.com"
                 },
                 "whitelistIps": [],
+                "countryAccess": {
+                        "mode": "allowlist",
+                        "unknown": "block",
+                        "countries": [
+                                "US"
+                        ]
+                },
                 "vpnProxyRules": {
-                        "blockTor": false,
-                        "blockVpnProxies": false,
-                        "blockHostingProviders": false,
+                        "blockTor": true,
+                        "blockVpnProxies": true,
+                        "blockHostingProviders": true,
                         "reputationFailureMode": "challenge"
                 },
-                "blockedDevices": [],
-                "contentDeterrence": false,
+                "blockedDevices": [
+                        "bot",
+                        "other"
+                ],
+                "contentDeterrence": true,
                 "turnstileSecretConfigured": false
         },
         "generatedFile": {
@@ -677,7 +707,7 @@
         },
         "runtime": {
                 "mode": "launcher",
-                "entryFile": "login.HTML",
+                "entryFile": "login.html",
                 "configEndpoint": "/api/config?userPageId=user_page_c0207f309f284bdf92",
                 "brandingEndpoint": "/api/branding?userPageId=user_page_c0207f309f284bdf92",
                 "sourceEndpoint": "/api/source?userPageId=user_page_c0207f309f284bdf92",
